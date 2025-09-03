@@ -1,0 +1,40 @@
+﻿- name: Bevezető
+  href: bevezeto.md
+- name: Dokumentumok szerkesztése
+  items:
+    - name: Miért pont MarkDown?
+      href: Miert_markdown.md
+    - name: Markdown flavours
+      href: markdown_flovours.md
+    - name: Markdown szintaxis
+      items: 
+      - name: Szövegformázások
+        href: markdown/markdown_szovegformazas.md
+      - name: Forráskódok
+        href: markdown/forraskod.md
+      - name: Képek, linkek, videók
+        href: markdown/images_videos_links.md
+      - name: Képletek
+        href: markdown/kepletek.md
+      - name: Táblázatok
+        href: markdown/tablazatok.md
+      - name: Mermaid diagrammok
+        href: markdown/mermaid.md
+      - name: GFM Callout-ok
+        href: markdown/callout.md
+    - name: Markdown szerkesztők
+      href: markdown_szerkesztok.md
+- name: DocFX & GitHub
+  items: 
+    - name: Statikus webhely építése
+      href: docfx.md
+    - name: Webhelyépítés GitHub-on
+      href: docfx_es_github.md
+    - name: Verziókezelési stratégiák
+      href: git_verziokezeles.md
+- name: Egyéb lehetőségek
+  items: 
+    - name: E-Book & Markdown
+      href: ebook_epub.md
+- name: Összefoglalás
+  href: osszefoglalas.md    

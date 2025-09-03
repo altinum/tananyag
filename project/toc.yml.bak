@@ -1,0 +1,5 @@
+﻿- name: Home
+  href: index.md
+- name: Lorem ipsum 
+  href: tantargy_1/index.md
+  toc: tantargy_1/toc.yml

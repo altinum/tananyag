@@ -1,0 +1,43 @@
+{
+  "build": {
+    "content": [
+      {
+        "files": [
+          "**/*.{md,yml}"
+        ],
+        "exclude": [
+          "_site/**"
+        ]
+      }
+    ],
+    "resource": [
+      {
+        "files": [
+          "images/**",
+          "**/*.png",
+          "**/*.html",
+          "**/*.zip",
+          "**/*.gif",
+          "**/*.docx",
+          "**/*.txt",
+          "**/*.jpg",
+          "**/*.jpeg",
+          "**/*.csv",
+          "**/*.sql",
+          "**/*.pptx"
+        ]
+      }
+    ],
+    "output": "_site",
+    "template": [
+      "default",
+      "modern"
+    ],
+    "globalMetadata": {
+      "_appName": "Minta tartalom",
+      "_appTitle": "Minta tartalom",
+      "_enableSearch": true,
+      "pdf": false
+    }
+  }
+}

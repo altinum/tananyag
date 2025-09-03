@@ -1,0 +1,8 @@
+﻿- name: Home
+  href: index.md
+- name: Útmutató
+  href: tantargy_2/bevezeto.md
+  toc: tantargy_2/toc.yml
+- name: Lorem ipsum 
+  href: tantargy_1/01_oldal.md
+  toc: tantargy_1/toc.yml

@@ -1,0 +1,3 @@
+## DocFX alternatívák
+
+Az alternatívák közül talán a Jekyll (https://jekyllrb.com/) a legfigyelemreméltóbb. Sokkal inkább testreszabható, mint a DocFX, de ennek megfelelően jóval összetettebb a használata. Mint ahogy a fenti leírásból kitűnik, ha előre elkészített repozitórium sablon használatával a DocFX-el való munka a tartalomjegyzékek megírására korlátozódik. A MarkDown formátum kiválóan hordozható a különböző dokumentumgeneráló rendszerek között.így az átállással már elkészült anyagokat nem érinti.
